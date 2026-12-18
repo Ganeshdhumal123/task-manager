@@ -81,7 +81,7 @@ const TaskForm = ({ editingTask, onSubmit, onCancelEdit, submitting }) => {
   };
 
   return (
-    <form className="task-form card" onSubmit={handleSubmit} noValidate>
+    <form className={`task-form card ${editingTask ? 'is-editing' : ''}`} onSubmit={handleSubmit} noValidate>
       <h2>{editingTask ? 'Edit Task' : 'Add New Task'}</h2>
 
       {validationError && (

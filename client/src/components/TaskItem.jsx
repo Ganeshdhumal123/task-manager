@@ -28,7 +28,11 @@ const TaskItem = ({ task, onToggleStatus, onEdit, onDelete }) => {
   const overdue = isTaskOverdue(task);
 
   return (
-    <article className={`task-item card ${isCompleted ? 'task-completed' : ''}`}>
+    <article
+      className={`task-item card ${isCompleted ? 'task-completed' : ''} ${
+        overdue ? 'task-overdue' : ''
+      }`}
+    >
       <div className="task-header">
         <div className="task-title-wrap">
           <h3 className="task-title">{task.title}</h3>
