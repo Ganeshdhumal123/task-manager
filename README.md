@@ -150,12 +150,25 @@ npm test
 
 ## Screenshots
 
-<!-- Add screenshots of the application UI here (e.g., dashboard, task creation, filters). -->
+### Task Manager Dashboard
 
-*Screenshots will be added here.*
+![Task Manager Dashboard](screenshots/dashboard.png)
 
 ## AI Development Experience
 
-<!-- Write your personal reflection on building this project with AI assistance here. -->
+Document 3–5 development activities where you used the **Code0 VS Code Extension** (`frigga.code0`):
 
-*To be filled in by the author.*
+1. **Activity 1 — `<Task / Feature / Bug>`**
+   - **How Code0 helped:** `<Explain how you used Code0>`
+   - **What I independently verified:** `<Tests, browser checks, or code review performed>`
+   - **Final outcome:** `<Result>`
+
+2. **Activity 2 — `<Task / Feature / Bug>`**
+   - **How Code0 helped:** `<Explain how you used Code0>`
+   - **What I independently verified:** `<Tests, browser checks, or code review performed>`
+   - **Final outcome:** `<Result>`
+
+3. **Activity 3 — `<Task / Feature / Bug>`**
+   - **How Code0 helped:** `<Explain how you used Code0>`
+   - **What I independently verified:** `<Tests, browser checks, or code review performed>`
+   - **Final outcome:** `<Result>`
